@@ -20,7 +20,7 @@ Below is the index of all project documentation. Click on any link to navigate t
 ## Quick Specifications Reference
 
 * **Architecture:** Cartesian, cantilever gantry
-* **Build Volume:** 160 × 170 × 200 mm
+* **Build Volume:** 160 × 160 × 160 mm
 * **Supported Materials:** 1.75mm PLA only (Unheated bed)
 * **Firmware:** Klipper (hosted on Raspberry Pi Zero 2W)
 * **Controller:** RAMPS 1.4 (Arduino Mega 2560 base)
