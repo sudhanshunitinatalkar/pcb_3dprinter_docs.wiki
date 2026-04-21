@@ -6,6 +6,8 @@ Welcome to the official documentation repository for the **3D Printer**, a custo
 
 Below is the index of all project documentation. Click on any link to navigate to the respective manual:
 
+* **[Getting Started](getting_started.md)**
+  *Start Here.*
 * **[Product Requirements Document (PRD)](prd.md)**
   *High-level goals, requirements, and scope of the printer project.*
 * **[System Specification (SYS-SPEC)](sysspec.md)**
